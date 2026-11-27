@@ -1,0 +1,19 @@
+# Compiled binaries
+*.exe
+*.out
+*.o
+output/
+
+# Extensionless files are compiled binaries here (ignore all, re-include dirs and files with an extension)
+*
+!*/
+!*.*
+
+# Editor / extension data
+.vscode/
+.cph/
+tempCodeRunnerFile.*
+
+# Scratch I/O used while solving
+input.txt
+output.txt
